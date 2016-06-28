@@ -1,2 +1,1 @@
-Welcome to the erlsemaphore wiki!
-
+# [Benchmarks](https://github.com/lrascao/erlsemaphore/wiki/Benchmarks)
