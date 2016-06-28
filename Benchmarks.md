@@ -1,1 +1,1 @@
-latest benchmark (using basho_bench):
+![28Jun2016-113202-16b01ce5](https://github.com/lrascao/erlsemaphore/blob/develop/bench/reports/28Jun2016-113202-16b01ce5/erlsemaphore.summary.28Jun2016-113202.png?raw=true)
